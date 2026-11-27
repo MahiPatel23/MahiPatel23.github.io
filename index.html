@@ -89,12 +89,30 @@ nav{
 }
 .hbadge-dot{width:5px;height:5px;border-radius:50%;background:var(--mint);}
 
+/* BIG NAME */
+.hero-hello{
+  font-family:var(--mono);font-size:clamp(12px,1.3vw,15px);
+  color:var(--mint);letter-spacing:0.14em;margin-bottom:0.75rem;
+}
+.hero-hi{
+  font-family:var(--serif);
+  font-size:clamp(4rem,10vw,9rem);
+  font-weight:900;line-height:0.95;
+  letter-spacing:-0.03em;
+  margin-bottom:1.5rem;
+}
+.hi-name{
+  font-style:italic;
+  background:linear-gradient(90deg,var(--mint),var(--purple));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  padding-right:0.1em;
+}
 .hero-h1{
   font-family:var(--serif);
-  font-size:clamp(3.5rem,7vw,6.5rem);
-  font-weight:800;line-height:1.0;
-  letter-spacing:-0.02em;
-  margin-bottom:1.5rem;
+  font-size:clamp(1.6rem,3.2vw,2.8rem);
+  font-weight:800;line-height:1.15;
+  letter-spacing:-0.01em;
+  margin-bottom:1.25rem;
 }
 .h1-mint{color:var(--mint);font-style:italic;}
 .h1-purple{color:var(--purple);font-style:italic;}
@@ -359,7 +377,8 @@ footer{
   .section{padding:3rem 1.25rem;}
   nav{padding:0 1.25rem;}
   .hero{padding:70px 1.25rem 1.25rem;}
-  .hero-h1{font-size:3rem;}
+  .hero-hi{font-size:4.5rem;}
+  .hero-h1{font-size:1.6rem;}
   .nav-pills{display:none;}
   .stat-row{grid-template-columns:1fr 1fr;}
   .stack-grid{grid-template-columns:1fr;}
@@ -396,10 +415,14 @@ footer{
       <span class="hbadge">B.S. DATA SCIENCE · UIC</span>
       <span class="hbadge">GPA 3.46 / 4.0 · 3.73 / 4.0 (Transfer)</span>
     </div>
-    <h1 class="hero-h1">
-      Turning <span class="h1-mint">messy</span> <span class="h1-purple">data</span><br/>
-      into <span class="h1-purple">decisions</span>
+    <p class="hero-hello">// hello, world<span class="cur"></span></p>
+    <h1 class="hero-hi">
+      Hi, I'm<br/><span class="hi-name">Mahi.</span>
     </h1>
+    <h2 class="hero-h1">
+      Turning <span class="h1-mint">messy</span> <span class="h1-purple">data</span>
+      into <span class="h1-purple">decisions</span>
+    </h2>
     <p class="hero-sub">I'm a data science & business analytics student at UIC building ML systems, geospatial dashboards, and analyses that move past the chart and into the decision.</p>
     <div class="hero-btns">
       <a href="#work" class="btn btn-mint">browse_work() →</a>
